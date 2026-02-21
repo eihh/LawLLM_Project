@@ -1,0 +1,19 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 数据和结果
+data/
+results/
+models/
+
+# 虚拟环境
+venv/
+env/
+.venv/
+*.egg-info/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
